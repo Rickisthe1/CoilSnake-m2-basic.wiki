@@ -1,4 +1,4 @@
-EBプロジェクトエディタを開くと（CoilSnakeのメニューバーから開けます）、次の画面が表示されます：
+EBプロジェクトエディタを開くと（まきへびドライのメニューバーから開けます）、次の画面が表示されます：
 
 ![Main Screen Turn On](https://i.imgur.com/YHKUkXd.png)
 
