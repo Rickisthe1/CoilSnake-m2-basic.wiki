@@ -1,84 +1,84 @@
-### Useful Resources
-* [[Community Showcase | Community Showcase]]
-* [[The CCScript Library | CCScript Library]]
+### 有用なリソース
+* [[コミュニティショーケース|Community Showcase]]
+* [[CCScript ライブラリ | CCScript ライブラリ]]
 
-### Getting Started
-* [[Introduction]]
-* [[CoilSnake's Main Window | Tutorial: The Graphical User Interface]]
-* [[Project Directories]]
-* [[Your First Hack | Tutorial: Your First Hack]]
+### はじめに
+* [[はじめに］
+* [[CoilSnake のメインウィンドウ | チュートリアル: グラフィカルユーザインタフェース]]
+* プロジェクトディレクトリ]]
+* [[Your First Hack | チュートリアル: 最初のハック]]
 
-### Sprites and Graphics
-* [[Overworld Sprites]]
-   * [[Adding a New Sprite Palette]]
-* [[Battle Backgrounds]]
-* [[Battle Sprites]]
-* [[Title Screen]]
-* [[Window Graphics]]
-* [[Logos]]
-   * [[Sound Stone Graphics]]
-* [[Fonts]]
-   * [[Faking Names Longer Than 5 Letters]]
-* [[Animations]]
-* [[Swirls]]
+### スプライトとグラフィック
+* オーバーワールドのスプライト]]。
+   * [[新しいスプライトパレットの追加]]
+バトル背景]] * [[バトルスプライト
+* バトルスプライト]]
+* タイトル画面]]
+ウィンドウのグラフィック]] * [[ロゴ]]
+* ロゴ]]
+   * サウンドストーングラフィックス]]
+* フォント]]
+   * 5文字以上の名前のフェイク]]
+* アニメーション]]
+* 渦巻き
 
-### Characters and Dialogue
-* [[NPCs]]
-* [[CCScript]]
-* [[Event Flags]]
-* [[Playable Characters | Tutorial: Playable Characters]]
-* [[Temporary Party Members]]
-* [[PSI Abilities | Tutorial: PSI Abilities]]
+### キャラクターと対話
+* [[NPCs］
+* CCスクリプト]]。
+* イベントフラグ]]
+* [[プレイアブルキャラクター｜チュートリアル：プレイアブルキャラクター]]
+* [[臨時パーティ・メンバー]]
+* [[PSIアビリティ | チュートリアル: PSIアビリティ]]
 
-### Misc.
-* [[Items]]
-* [[Shops]]
-* [[Windows]]
-* [[Patches]]
+### その他
+* アイテム]]
+* ショップ]]
+* ウィンドウ]]
+* パッチ]]
 
-### Music
-* [[Music Directory]]
-* [[EBMusEd]]
-* [[Map Music]]
+### 音楽
+* 音楽ディレクトリ]]
+音楽ディレクトリ]] * [[EBMusEd
+* 地図音楽]]
 
-### Map Editing
-* [[EB Project Editor]]
-* [[Tile Data]]
-  * [[Graphical Animations]]
-* [[Tile Editor]]
-* [[Collision Data]]
-* [[Adding Map Palettes]]
-* [[Map Editor | Tutorial: Map Editor]]
-* [[Doors | Tutorial: Door Editor]]
-* [[Warp Styles]]
-* [[Enemy Placement | Tutorial: Enemy Editor]]
-* [[Hotspots | Tutorial: Hotspot Editor]]
+### マップ編集
+* プロジェクトエディタ]]
+* タイルデータ]]
+  * グラフィカルアニメーション]]
+* タイルエディタ]]
+* コリジョンデータ]]
+* マップパレット]]の追加
+マップエディタ]] * [[チュートリアル：マップエディタ
+ドア｜チュートリアル：ドアエディタ]] * [[ワープスタイル｜チュートリアル：ワープエディタ
+ワープスタイル]] * [[敵の配置]] * [[マップパレット]]の追加
+敵の配置｜チュートリアル：エネミーエディター]] * [[ホットスポット｜チュートリアル：エネミーエディター
+* [[ホットスポット｜チュートリアル：ホットスポットエディター]]
 
-### Battle Data
-* [[Actions | Tutorial: Actions]]
-* [[Enemies | Tutorial: Enemies]]
-* [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
+### バトルデータ
+* [[アクション｜チュートリアル：アクション]]
+* [[エネミー｜チュートリアル：エネミー]]
+* [[バトルの背景｜チュートリアル：バトルの背景]]
 
-### Fan Translation Tutorial
-* [[Introduction | Tutorial: Translating EarthBound]]
-* [[Translating The Main Text | Tutorial: Translating Main Text]]
-* [[Trying Out Your Translation | Tutorial: Trying Your Translation]]
-* [[Translating Enemies and Items | Tutorial: Translating Items and Enemies]]
-* [[Modifying Game Fonts | Tutorial: Modifying Game Fonts]]
+### ファン翻訳チュートリアル
+* [[はじめに｜チュートリアル：EarthBoundの翻訳]]
+* [[本文の翻訳｜チュートリアル：本文の翻訳]]
+* [[Trying Out Your Translation | Tutorial: あなたの翻訳を試す]]
+* [[敵とアイテムの翻訳｜チュートリアル：アイテムと敵の翻訳]] * [[ゲームフォントの変更｜チュートリアル：ゲームフォントの変更
+* [[Modifying Game Fonts | Tutorial: Modifying Game Fonts]] ゲームフォントの変更
 * [[Translating Misc Text | Tutorial: Translating Misc Text]]
-* [[Translating and Adjusting Menus | Tutorial: Translating and Adjusting Menus]]
-* [[Export and Modify Compressed Graphics | Tutorial: Export and Modify Compressed Graphics]]
-* [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]]
-* [[Cast Credits | Tutorial: Cast Credits]]
-* [[Staff Credits | Tutorial: Staff Credits]]
-* [[Translating "THE END... ?" Animation | Tutorial: Translating "THE END... ?" Animation]]
+* [[メニューの翻訳と調整 | チュートリアル: メニューの翻訳と調整]]
+* [[Export and Modify Compressed Graphics | Tutorial： 圧縮されたグラフィックスのエクスポートと修正]] * [[HP/PP text box
+* [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]] [[HP/PPテキストボックスグラフィックス]]。
+* [[キャストクレジット｜チュートリアル：キャストクレジット]]
+* [[スタッフクレジット｜チュートリアル：スタッフクレジット]]
+* [[「THE END...? アニメーション｜チュートリアル： THE END... ? "を翻訳する。アニメーション]]
 
-### Advanced
+### 上級編
 
-* [[Action Script]]
-* [[Assembly hacking]]
-* [[Used RAM]]
+* アクションスクリプト]]
+* アセンブリハッキング]]。
+* 使用RAM]]
 
-### CoilSnake Tech Support
-* [[Error Library]] 
-* [[Troubleshooting]]
+### コイルスネーク技術サポート
+* エラーライブラリ]] 
+* トラブルシューティング]]
