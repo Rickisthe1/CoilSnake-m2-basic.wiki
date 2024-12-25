@@ -1,84 +1,73 @@
-### Useful Resources
-* [[Community Showcase | Community Showcase]]
-* [[The CCScript Library | CCScript Library]]
-
-### Getting Started
-* [[Introduction]]
-* [[CoilSnake's Main Window | Tutorial: The Graphical User Interface]]
-* [[Project Directories]]
-* [[Your First Hack | Tutorial: Your First Hack]]
-
-### Sprites and Graphics
-* [[Overworld Sprites]]
-   * [[Adding a New Sprite Palette]]
-* [[Battle Backgrounds]]
-* [[Battle Sprites]]
-* [[Title Screen]]
-* [[Window Graphics]]
-* [[Logos]]
-   * [[Sound Stone Graphics]]
-* [[Fonts]]
-   * [[Faking Names Longer Than 5 Letters]]
-* [[Animations]]
-* [[Swirls]]
-
-### Characters and Dialogue
-* [[NPCs]]
+### 有用なリソース
+* [[コミュニティショーケース | コミュニティショーケース]]
+* [[CCScriptライブラリ | CCScriptライブラリ]]
+### 始めに
+* [[はじめに]]
+* [[まきへびドライのメインウィンドウ | チュートリアル: グラフィカルユーザーインターフェイス]]
+* [[プロジェクトディレクトリ]]
+* [[初めてのハック | チュートリアル: 初めてのハック]]
+### スプライトとグラフィック
+* [[オーバーワールドスプライト]]
+* [[新しいスプライトパレットの追加]]
+* [[バトル背景]]
+* [[バトルスプライト]]
+* [[タイトル画面]]
+* [[ウィンドウグラフィック]]
+* [[ロゴ]]
+* [[サウンドストーングラフィック]]
+* [[フォント]]
+* [[5文字以上の名前を偽装]]
+* [[アニメーション]]
+* [[渦巻き]]
+### キャラクターとダイアログ
+* [[NPC]]
 * [[CCScript]]
-* [[Event Flags]]
-* [[Playable Characters | Tutorial: Playable Characters]]
-* [[Temporary Party Members]]
-* [[PSI Abilities | Tutorial: PSI Abilities]]
-
-### Misc.
-* [[Items]]
-* [[Shops]]
-* [[Windows]]
-* [[Patches]]
-
-### Music
-* [[Music Directory]]
+* [[イベントフラグ]]
+* [[プレイ可能キャラクター | チュートリアル: プレイ可能キャラクター]]
+* [[一時的なパーティーメンバー]]
+* [[PSI能力 | チュートリアル: PSI能力]]
+### その他
+* [[アイテム]]
+* [[ショップ]]
+* [[ウィンドウ]]
+* [[パッチ]]
+### 音楽
+* [[音楽ディレクトリ]]
 * [[EBMusEd]]
-* [[Map Music]]
-
-### Map Editing
-* [[EB Project Editor]]
-* [[Tile Data]]
-  * [[Graphical Animations]]
-* [[Tile Editor]]
-* [[Collision Data]]
-* [[Adding Map Palettes]]
-* [[Map Editor | Tutorial: Map Editor]]
-* [[Doors | Tutorial: Door Editor]]
-* [[Warp Styles]]
-* [[Enemy Placement | Tutorial: Enemy Editor]]
-* [[Hotspots | Tutorial: Hotspot Editor]]
-
-### Battle Data
-* [[Actions | Tutorial: Actions]]
-* [[Enemies | Tutorial: Enemies]]
-* [[Battle Backgrounds | Tutorial: Battle Backgrounds]]
-
-### Fan Translation Tutorial
-* [[Introduction | Tutorial: Translating EarthBound]]
-* [[Translating The Main Text | Tutorial: Translating Main Text]]
-* [[Trying Out Your Translation | Tutorial: Trying Your Translation]]
-* [[Translating Enemies and Items | Tutorial: Translating Items and Enemies]]
-* [[Modifying Game Fonts | Tutorial: Modifying Game Fonts]]
-* [[Translating Misc Text | Tutorial: Translating Misc Text]]
-* [[Translating and Adjusting Menus | Tutorial: Translating and Adjusting Menus]]
-* [[Export and Modify Compressed Graphics | Tutorial: Export and Modify Compressed Graphics]]
-* [[HP/PP text box graphics | Tutorial: HP/PP text box graphics]]
-* [[Cast Credits | Tutorial: Cast Credits]]
-* [[Staff Credits | Tutorial: Staff Credits]]
-* [[Translating "THE END... ?" Animation | Tutorial: Translating "THE END... ?" Animation]]
-
-### Advanced
-
-* [[Action Script]]
-* [[Assembly hacking]]
-* [[Used RAM]]
-
-### CoilSnake Tech Support
-* [[Error Library]] 
-* [[Troubleshooting]]
+* [[マップ音楽]]
+### マップ編集
+* [[EBプロジェクトエディタ]]
+* [[タイルデータ]]
+* [[グラフィカルアニメーション]]
+* [[タイルエディタ]]
+* [[衝突データ]]
+* [[マップパレットの追加]]
+* [[マップエディタ | チュートリアル: マップエディタ]]
+* [[ドア | チュートリアル: ドアエディタ]]
+* [[ワープスタイル]]
+* [[敵配置 | チュートリアル: 敵エディタ]]
+* [[ホットスポット | チュートリアル: ホットスポットエディタ]]
+### バトルデータ
+* [[アクション | チュートリアル: アクション]]
+* [[敵 | チュートリアル: 敵]]
+* [[バトル背景 | チュートリアル: バトル背景]]
+### ファン翻訳チュートリアル
+* [[はじめに | チュートリアル: EarthBoundの翻訳]]
+* [[メインテキストの翻訳 | チュートリアル: メインテキストの翻訳]]
+* [[翻訳を試してみる | チュートリアル: 翻訳を試してみる]]
+* [[敵とアイテムの翻訳 | チュートリアル: アイテムと敵の翻訳]]
+* [[ゲームフォントの修正 | チュートリアル: ゲームフォントの修正]]
+* [[その他のテキストの翻訳 | チュートリアル: その他のテキストの翻訳]]
+* [[メニューの翻訳と調整 | チュートリアル: メニューの翻訳と調整]]
+* [[圧縮グラフィックのエクスポートと修正 | チュートリアル: 圧縮グラフィックのエクスポートと修正]]
+* [[HP/PPテキストボックスグラフィック | チュートリアル: HP/PPテキストボックスグラフィック]]
+* [[キャストクレジット | チュートリアル: キャストクレジット]]
+* [[スタッフクレジット | チュートリアル: スタッフクレジット]]
+* [["THE END... ?" アニメーションの翻訳 | チュートリアル: "THE END... ?" アニメーションの翻訳]]
+### 高度な
+* [[アクションスクリプト]]
+* [[アセンブリハッキング]]
+* [[使用メモリ]]
+### まきへびドライテクニカルサポート
+* [[エラーレポジトリ]]
+* [[トラブルシューティング]]
