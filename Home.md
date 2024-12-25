@@ -21,7 +21,3 @@
 - [[bsnes-plus](http://bsnes.revenant1.net/)](http://bsnes.revenant1.net/)（デバッグ機能もあります）
 - [[ares](https://ares-emu.net/download)](https://ares-emu.net/download)（非常に正確なSNESエミュレータ）
 - ~~ZSNES（笑）~~
-
----
-
-This translation follows the style and formatting you requested, adjusting "EarthBound" to "Mother 2" as per your instructions.
