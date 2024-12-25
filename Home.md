@@ -1,7 +1,3 @@
-Here's the translation of the text into Japanese:
-
----
-
 ## CoilSnake wikiへようこそ！
 
 ここは、PK Hackコミュニティが私たちのお気に入りのゲーム『Mother 2』のハッキングに関する知識を集めた場所です！
